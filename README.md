@@ -1,5 +1,9 @@
 # BTC Ledger bot — make.fun entry
 
+[![BTC Ledger](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![Rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/lixue-007/BTC/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![Reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/lixue-007/BTC/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+
 Trading bot for the make.fun bounty **"BTC Ledger: Trade 3 Assets, Keep the
 Most BTC"** ($50: 1st $30 / 2nd $14 / 3rd $6, entries close 2026-12-11 20:00
 CST, free entry). The bot starts with 1 BTC of paper money and trades ETH,
